@@ -1,0 +1,18 @@
+{
+  "metode": "rapidocr",
+  "nama": "RapidOCR + aturan",
+  "split": "uji",
+  "versi_label": [
+    "2.0.0"
+  ],
+  "jumlah_struk": 94,
+  "total_benar": 0.8829787234042553,
+  "item_precision": 0.8619246861924686,
+  "item_recall": 0.8765957446808511,
+  "salah_baca": 22,
+  "salah_baca_ditandai": 19,
+  "total_salah": 11,
+  "total_salah_ditandai": 11,
+  "benar": 72,
+  "benar_ditandai": 4
+}

@@ -45,6 +45,14 @@ Label CORD versi v0.1.
 <!-- /validasi-20 -->
 
 <!-- uji -->
+100 struk uji, dijalankan sekali setelah semua pengaturan selesai:
+
+| Metode | Struk | Total benar | Item precision | Item recall | Salah baca yang ditandai | Lolos | Alarm palsu |
+|---|---|---|---|---|---|---|---|
+| RapidOCR + aturan | 94 | 88,3% | 86,2% | 87,7% | 19 dari 22 | 3 | 4 dari 72 |
+| Gemini (gemini-3.5-flash-lite) | 94 | 98,9% | 90,2% | 97,4% | 0 dari 5 | 5 | 2 dari 89 |
+
+Label CORD versi 2.0.0.
 <!-- /uji -->
 
 Arti kolom:
@@ -157,7 +165,6 @@ struk/label.py       mengubah label CORD ke format yang sama
 struk/metrik.py      cara menilai
 struk/evaluasi.py    menjalankan evaluasi dan mengisi tabel
 struk/kembar.py      mencari foto yang sama di dua split
-catatan/30-struk.md  temuan dari melihat struk satu per satu
 ```
 
 ## Batasan

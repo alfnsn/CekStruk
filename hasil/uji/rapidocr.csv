@@ -1,0 +1,95 @@
+nomor,total_label,total_tebakan,total_benar,angka_benar,item_cocok,item_tebakan,item_label,perlu_review,masalah,label_janggal
+00000,60000,60000,True,True,1,1,1,True,jumlah item 0 tidak sama dengan subtotal 60000,True
+00001,91000,91000,True,True,3,3,3,False,,False
+00002,28000,28000,True,False,1,2,1,False,,True
+00003,11000,11000,True,True,1,1,1,False,,False
+00004,174600,174600,True,True,3,3,3,False,,False
+00005,31000,31000,True,True,1,1,1,False,,False
+00006,46000,46000,True,True,3,3,3,False,,False
+00007,111000,111000,True,True,1,1,1,True,jumlah item 100000 tidak sama dengan subtotal 100909,True
+00008,50000,50000,True,True,1,3,1,False,,False
+00010,17000,17000,True,True,1,1,1,False,,False
+00011,230000,230000,True,True,1,1,1,False,,False
+00013,51300,,False,False,0,0,2,True,item tidak terbaca; total tidak terbaca,False
+00014,281435,281435,True,True,6,6,6,False,,False
+00015,63000,63000,True,True,2,2,2,False,,False
+00016,70000,70000,True,True,2,5,2,False,,False
+00017,91000,91000,True,True,3,6,6,False,,False
+00018,156000,,False,False,1,1,1,True,total tidak terbaca,False
+00019,176000,176000,True,True,2,2,2,False,,False
+00020,377859,,False,False,3,3,5,True,total tidak terbaca,False
+00021,38000,38000,True,False,0,1,2,True,jumlah item 3000 tidak sama dengan total 38000,False
+00022,40000,40000,True,True,2,2,2,False,,False
+00023,63000,63000,True,True,2,2,2,False,,False
+00024,118000,118000,True,True,2,2,3,False,,False
+00025,43000,43000,True,True,3,3,3,False,,False
+00026,138000,138000,True,True,1,3,2,True,jumlah item 130000 tidak sama dengan subtotal 138000,True
+00027,61600,61600,True,True,2,2,2,False,,False
+00028,426195,426195,True,True,3,3,3,False,,False
+00029,145900,54455,False,False,1,1,6,True,jumlah item 10909 tidak sama dengan subtotal 132636; subtotal + pajak 145900 tidak sama dengan total 54455,False
+00030,31500,31500,True,True,1,1,1,False,,False
+00031,113886,113886,True,True,2,2,2,False,,False
+00032,24000,24000,True,True,1,1,1,False,,False
+00033,148127,148127,True,False,1,1,3,True,jumlah item 50500 tidak sama dengan subtotal 117500; subtotal - diskon + layanan + pajak 81127 tidak sama dengan total 148127,False
+00034,93500,93500,True,True,2,2,2,False,,False
+00035,54000,5000,False,False,4,4,4,True,jumlah item 54000 tidak sama dengan total 5000,False
+00036,40000,,False,False,1,2,1,True,total tidak terbaca,False
+00038,664329,664329,True,True,8,9,9,False,,False
+00040,68000,68000,True,True,1,2,2,False,,False
+00041,365000,365000,True,True,10,10,10,False,,False
+00042,16500,16500,True,True,1,1,1,False,,False
+00043,165000,165000,True,False,1,1,1,False,,False
+00044,30000,30000,True,True,1,1,1,False,,False
+00045,88000,88000,True,True,4,4,4,False,,False
+00046,40000,40000,True,True,2,2,2,False,,False
+00047,63000,63000,True,True,3,3,3,False,,False
+00048,25000,25000,True,True,1,1,1,False,,False
+00049,23000,23000,True,True,2,2,2,False,,False
+00050,19500,19500,True,False,1,3,1,True,jumlah item 37227 tidak sama dengan total 19500,False
+00051,334000,334000,True,False,3,4,4,True,subtotal + pembulatan 637668 tidak sama dengan total 334000,True
+00052,40000,40000,True,True,2,2,2,False,,False
+00053,123585,123585,True,True,3,3,3,False,,False
+00054,10000,10000,True,True,1,1,1,False,,False
+00055,54000,54000,True,True,2,2,2,False,,False
+00056,8999,-8999,False,False,1,1,1,True,subtotal 8181 tidak sama dengan total -8999,False
+00058,60500,60500,True,True,1,1,1,False,,False
+00059,680500,680500,True,False,9,9,9,True,subtotal 618490 tidak sama dengan total 680500,True
+00060,26250,26250,True,True,1,2,2,False,,False
+00061,24500,24500,True,False,4,5,6,True,jumlah item -30900 tidak sama dengan subtotal 24500,False
+00062,48000,48000,True,True,2,2,2,False,,False
+00063,57000,57000,True,True,2,3,2,False,,False
+00064,16000,16000,True,True,1,1,1,False,,False
+00065,13000,13000,True,True,1,1,1,False,,False
+00066,40000,40000,True,True,1,1,2,False,,False
+00067,9500,9500,True,True,1,1,1,False,,False
+00068,20000,50000,False,False,1,1,1,True,jumlah item 20000 tidak sama dengan total 50000,False
+00069,74000,74000,True,True,3,3,3,False,,False
+00070,1565938,1565938,True,True,8,8,8,False,,False
+00071,198000,,False,False,1,1,1,True,total tidak terbaca,False
+00072,17500,17500,True,True,1,1,1,False,,False
+00073,22000,22000,True,True,2,2,2,False,,False
+00074,330264,330264,True,True,4,4,4,False,,False
+00075,282000,282000,True,True,6,6,6,False,,False
+00077,17000,17000,True,True,1,1,1,False,,False
+00078,30000,30000,True,False,1,2,1,False,,True
+00079,22000,22000,True,True,2,2,2,False,,False
+00080,25000,25000,True,True,1,1,1,False,,False
+00081,50000,50000,True,True,3,3,3,False,,False
+00082,385000,385000,True,True,3,3,3,False,,False
+00083,23000,23000,True,True,1,1,1,False,,False
+00084,39600,39600,True,True,2,2,2,False,,False
+00085,197450,197450,True,True,11,11,11,False,,False
+00086,22000,22000,True,True,2,2,2,False,,False
+00087,40150,40150,True,True,1,1,1,False,,False
+00088,47000,47000,True,True,2,2,2,False,,False
+00089,40000,,False,False,1,2,1,True,total tidak terbaca,False
+00090,29500,29500,True,True,1,1,1,False,,False
+00091,21000,21000,True,False,0,1,2,True,jumlah item -21000 tidak sama dengan total 21000,False
+00092,240000,,False,False,1,1,1,True,total tidak terbaca,False
+00093,17999,17999,True,True,1,1,1,False,,False
+00094,140063,140063,True,True,3,6,4,True,subtotal + pajak 131733 tidak sama dengan total 140063,False
+00095,61799,61799,True,True,2,2,2,False,,False
+00096,41000,41000,True,True,1,1,1,False,,False
+00097,55000,55000,True,True,3,3,3,False,,False
+00098,250690,250690,True,False,2,2,3,True,jumlah item 156000 tidak sama dengan subtotal 215000; subtotal + layanan + pajak 309690 tidak sama dengan total 250690,False
+00099,75000,75000,True,True,1,7,1,False,,False
