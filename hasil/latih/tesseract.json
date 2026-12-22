@@ -1,0 +1,17 @@
+{
+  "metode": "tesseract",
+  "split": "latih",
+  "versi_label": [
+    "v0.1"
+  ],
+  "jumlah_struk": 456,
+  "total_benar": 0.4298245614035088,
+  "item_precision": 0.5653153153153153,
+  "item_recall": 0.4012789768185452,
+  "salah_baca": 358,
+  "salah_baca_ditandai": 355,
+  "total_salah": 260,
+  "total_salah_ditandai": 258,
+  "benar": 98,
+  "benar_ditandai": 12
+}

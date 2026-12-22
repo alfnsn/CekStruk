@@ -1,0 +1,17 @@
+{
+  "metode": "rapidocr",
+  "split": "validasi",
+  "versi_label": [
+    "v0.1"
+  ],
+  "jumlah_struk": 96,
+  "total_benar": 0.9895833333333334,
+  "item_precision": 0.9073170731707317,
+  "item_recall": 0.8611111111111112,
+  "salah_baca": 14,
+  "salah_baca_ditandai": 12,
+  "total_salah": 1,
+  "total_salah_ditandai": 1,
+  "benar": 82,
+  "benar_ditandai": 3
+}

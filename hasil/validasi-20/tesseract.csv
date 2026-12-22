@@ -1,0 +1,21 @@
+nomor,total_label,total_tebakan,total_benar,angka_benar,item_cocok,item_tebakan,item_label,perlu_review,masalah,label_janggal
+00000,45500,,False,False,0,4,3,True,total tidak terbaca,False
+00001,23000,23000,True,True,1,2,1,False,,False
+00002,20000,,False,False,0,1,1,True,total tidak terbaca,False
+00003,28000,,False,False,0,0,1,True,item tidak terbaca; total tidak terbaca,False
+00004,41000,0,False,False,0,1,1,True,subtotal 41000 tidak sama dengan total 0,False
+00005,8000,,False,False,0,1,1,True,total tidak terbaca,False
+00006,123000,123100,False,False,1,3,3,True,jumlah item 43000 tidak sama dengan total 123100,False
+00007,59500,,False,False,0,0,1,True,item tidak terbaca; total tidak terbaca,False
+00008,11700,11700,True,False,1,2,2,True,jumlah item 66000 tidak sama dengan subtotal 11700,False
+00009,20000,,False,False,1,1,1,True,total tidak terbaca,False
+00010,60000,,False,False,2,2,2,True,total tidak terbaca,False
+00011,89100,89100,True,True,3,4,4,False,,False
+00012,72000,72000,True,True,1,1,1,False,,False
+00013,45500,45500,True,True,2,2,2,False,,False
+00014,39600,39600,True,True,2,2,2,False,,False
+00015,59400,59400,True,True,2,2,2,False,,False
+00016,20000,100000,False,False,0,0,1,True,item tidak terbaca,False
+00017,20000,0,False,False,0,2,1,True,jumlah item 40800 tidak sama dengan total 0,False
+00018,25000,,False,False,2,2,2,True,total tidak terbaca,False
+00019,42500,42900,False,False,0,1,3,True,jumlah item 17000 tidak sama dengan total 42900,False

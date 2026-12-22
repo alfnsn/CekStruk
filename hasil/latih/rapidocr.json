@@ -1,0 +1,17 @@
+{
+  "metode": "rapidocr",
+  "split": "latih",
+  "versi_label": [
+    "v0.1"
+  ],
+  "jumlah_struk": 456,
+  "total_benar": 0.9210526315789473,
+  "item_precision": 0.8801619433198381,
+  "item_recall": 0.8689048760991207,
+  "salah_baca": 106,
+  "salah_baca_ditandai": 102,
+  "total_salah": 36,
+  "total_salah_ditandai": 34,
+  "benar": 350,
+  "benar_ditandai": 14
+}

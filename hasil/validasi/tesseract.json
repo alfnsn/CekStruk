@@ -1,0 +1,17 @@
+{
+  "metode": "tesseract",
+  "split": "validasi",
+  "versi_label": [
+    "v0.1"
+  ],
+  "jumlah_struk": 96,
+  "total_benar": 0.3333333333333333,
+  "item_precision": 0.4935064935064935,
+  "item_recall": 0.35185185185185186,
+  "salah_baca": 79,
+  "salah_baca_ditandai": 79,
+  "total_salah": 64,
+  "total_salah_ditandai": 64,
+  "benar": 17,
+  "benar_ditandai": 1
+}

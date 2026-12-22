@@ -1,0 +1,18 @@
+{
+  "metode": "gemini",
+  "nama": "Gemini (gemini-3.5-flash-lite)",
+  "split": "validasi",
+  "versi_label": [
+    "v0.1"
+  ],
+  "jumlah_struk": 20,
+  "total_benar": 1.0,
+  "item_precision": 0.9166666666666666,
+  "item_recall": 0.9428571428571428,
+  "salah_baca": 0,
+  "salah_baca_ditandai": 0,
+  "total_salah": 0,
+  "total_salah_ditandai": 0,
+  "benar": 20,
+  "benar_ditandai": 0
+}
